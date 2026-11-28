@@ -26,14 +26,20 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ndengafranck
 
+      - name: Build language pie charts and skill levels
+        run: node scripts/update-language-charts.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ndengafranck
+
       - name: Commit dashboard when it changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- public/images/repository-dashboard.svg
+          git add -- public/images/repository-dashboard.svg public/images/language-charts.svg
           if git diff --cached --quiet; then
-            echo "Dashboard is unchanged."
+            echo "Charts are unchanged."
             exit 0
           fi
-          git commit -m "chore: update GitHub repository dashboard"
+          git commit -m "chore: update GitHub dashboard and language charts"
           git push
