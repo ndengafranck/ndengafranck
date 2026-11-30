@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="504" viewBox="0 0 1000 504" fill="none" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="title description">
   <title id="title">Language charts for @ndengafranck</title>
-  <desc id="description">Pie chart of code by language and estimated skill level per language, based on 28 public repositories. Updated 2026-11-28.</desc>
+  <desc id="description">Pie chart of code by language and estimated skill level per language, based on 28 public repositories. Updated 2026-11-30.</desc>
   <defs>
     <linearGradient id="background" x1="20" y1="0" x2="980" y2="504" gradientUnits="userSpaceOnUse">
       <stop stop-color="#101A2D"/>
@@ -11,17 +11,17 @@
   <rect width="1000" height="504" rx="22" fill="url(#background)"/>
   <text x="38" y="43" fill="#77E4D2" font-size="11" font-weight="700" letter-spacing="2">MY SKILLS</text>
   <text x="38" y="68" fill="#C5D1E2" font-size="13">@ndengafranck · Calculated from my real public code</text>
-  <text x="961" y="43" fill="#91A2BA" font-size="11" text-anchor="end">UPDATED 2026-11-28 UTC</text>
+  <text x="961" y="43" fill="#91A2BA" font-size="11" text-anchor="end">UPDATED 2026-11-30 UTC</text>
   
   <rect x="36" y="90" width="300" height="362" rx="13" fill="#111E31" stroke="#7186A5" stroke-opacity=".22"/>
   <text x="56" y="120" fill="#F1F5F9" font-size="12" font-weight="700" letter-spacing=".8">MY CODE BY LANGUAGE</text>
   <g>
-    <path d="M186.00 123.00A72 72 0 0 1 200.32 265.56L195.15 240.08A46 46 0 0 0 186.00 149.00Z" fill="#F7DF1E" stroke="#111E31" stroke-width="2"/>
-    <path d="M200.32 265.56A72 72 0 0 1 115.15 182.17L140.74 186.80A46 46 0 0 0 195.15 240.08Z" fill="#3776AB" stroke="#111E31" stroke-width="2"/>
-    <path d="M115.15 182.17A72 72 0 0 1 150.61 132.30L163.39 154.94A46 46 0 0 0 140.74 186.80Z" fill="#3178C6" stroke="#111E31" stroke-width="2"/>
-    <path d="M150.61 132.30A72 72 0 0 1 166.43 125.71L173.49 150.73A46 46 0 0 0 163.39 154.94Z" fill="#E34F26" stroke="#111E31" stroke-width="2"/>
-    <path d="M166.43 125.71A72 72 0 0 1 180.99 123.17L182.80 149.11A46 46 0 0 0 173.49 150.73Z" fill="#7C5CFF" stroke="#111E31" stroke-width="2"/>
-    <path d="M180.99 123.17A72 72 0 0 1 185.40 123.00L185.62 149.00A46 46 0 0 0 182.80 149.11Z" fill="#A97BFF" stroke="#111E31" stroke-width="2"/>
+    <path d="M186.00 123.00A72 72 0 0 1 199.58 265.71L194.68 240.17A46 46 0 0 0 186.00 149.00Z" fill="#F7DF1E" stroke="#111E31" stroke-width="2"/>
+    <path d="M199.58 265.71A72 72 0 0 1 115.21 181.86L140.77 186.61A46 46 0 0 0 194.68 240.17Z" fill="#3776AB" stroke="#111E31" stroke-width="2"/>
+    <path d="M115.21 181.86A72 72 0 0 1 150.71 132.24L163.45 154.90A46 46 0 0 0 140.77 186.61Z" fill="#3178C6" stroke="#111E31" stroke-width="2"/>
+    <path d="M150.71 132.24A72 72 0 0 1 166.49 125.69L173.53 150.72A46 46 0 0 0 163.45 154.90Z" fill="#E34F26" stroke="#111E31" stroke-width="2"/>
+    <path d="M166.49 125.69A72 72 0 0 1 181.01 123.17L182.81 149.11A46 46 0 0 0 173.53 150.72Z" fill="#7C5CFF" stroke="#111E31" stroke-width="2"/>
+    <path d="M181.01 123.17A72 72 0 0 1 185.40 123.00L185.62 149.00A46 46 0 0 0 182.81 149.11Z" fill="#A97BFF" stroke="#111E31" stroke-width="2"/>
     <path d="M185.40 123.00A72 72 0 0 1 186.00 123.00L186.00 149.00A46 46 0 0 0 185.62 149.00Z" fill="#64748B" stroke="#111E31" stroke-width="2"/>
   </g>
   <text x="186" y="193" fill="#F1F5F9" font-size="17" font-weight="700" text-anchor="middle">3.4 MB</text>
@@ -29,13 +29,13 @@
   
     <circle cx="60" cy="300" r="5" fill="#F7DF1E"/>
     <text x="74" y="304" fill="#E3EAF5" font-size="12">JavaScript</text>
-    <text x="312" y="304" fill="#AAB8CD" font-size="12" text-anchor="end">46.8%</text>
+    <text x="312" y="304" fill="#AAB8CD" font-size="12" text-anchor="end">47.0%</text>
     <circle cx="60" cy="320" r="5" fill="#3776AB"/>
     <text x="74" y="324" fill="#E3EAF5" font-size="12">Python</text>
-    <text x="312" y="324" fill="#AAB8CD" font-size="12" text-anchor="end">31.0%</text>
+    <text x="312" y="324" fill="#AAB8CD" font-size="12" text-anchor="end">30.9%</text>
     <circle cx="60" cy="340" r="5" fill="#3178C6"/>
     <text x="74" y="344" fill="#E3EAF5" font-size="12">TypeScript</text>
-    <text x="312" y="344" fill="#AAB8CD" font-size="12" text-anchor="end">14.0%</text>
+    <text x="312" y="344" fill="#AAB8CD" font-size="12" text-anchor="end">13.9%</text>
     <circle cx="60" cy="360" r="5" fill="#E34F26"/>
     <text x="74" y="364" fill="#E3EAF5" font-size="12">HTML</text>
     <text x="312" y="364" fill="#AAB8CD" font-size="12" text-anchor="end">3.8%</text>
